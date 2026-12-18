@@ -1,0 +1,547 @@
+date,service,region,team,resource_id,usage_type,quantity,unit,unit_price,estimated_cost,source
+2026-09-01,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,640,Hrs,0.096,61.44,Simulated demo
+2026-09-02,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,699,Hrs,0.096,67.104,Simulated demo
+2026-09-03,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,758,Hrs,0.096,72.768,Simulated demo
+2026-09-04,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,582,Hrs,0.096,55.872,Simulated demo
+2026-09-05,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,408,Hrs,0.096,39.168,Simulated demo
+2026-09-06,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,408,Hrs,0.096,39.168,Simulated demo
+2026-09-07,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,757,Hrs,0.096,72.672,Simulated demo
+2026-09-08,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,582,Hrs,0.096,55.872,Simulated demo
+2026-09-09,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,641,Hrs,0.096,61.536,Simulated demo
+2026-09-10,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,699,Hrs,0.096,67.104,Simulated demo
+2026-09-11,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,758,Hrs,0.096,72.768,Simulated demo
+2026-09-12,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,407,Hrs,0.096,39.072,Simulated demo
+2026-09-13,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,408,Hrs,0.096,39.168,Simulated demo
+2026-09-14,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,699,Hrs,0.096,67.104,Simulated demo
+2026-09-15,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,757,Hrs,0.096,72.672,Simulated demo
+2026-09-16,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,583,Hrs,0.096,55.968,Simulated demo
+2026-09-17,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,641,Hrs,0.096,61.536,Simulated demo
+2026-09-18,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,699,Hrs,0.096,67.104,Simulated demo
+2026-09-19,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,407,Hrs,0.096,39.072,Simulated demo
+2026-09-20,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,408,Hrs,0.096,39.168,Simulated demo
+2026-09-21,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,641,Hrs,0.096,61.536,Simulated demo
+2026-09-22,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,699,Hrs,0.096,67.104,Simulated demo
+2026-09-23,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,757,Hrs,0.096,72.672,Simulated demo
+2026-09-24,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,583,Hrs,0.096,55.968,Simulated demo
+2026-09-25,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,641,Hrs,0.096,61.536,Simulated demo
+2026-09-26,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,407,Hrs,0.096,39.072,Simulated demo
+2026-09-27,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,408,Hrs,0.096,39.168,Simulated demo
+2026-09-28,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,583,Hrs,0.096,55.968,Simulated demo
+2026-09-29,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,640,Hrs,0.096,61.44,Simulated demo
+2026-09-30,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,700,Hrs,0.096,67.2,Simulated demo
+2026-09-01,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,427,Hrs,0.096,40.992,Simulated demo
+2026-09-02,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,466,Hrs,0.096,44.736,Simulated demo
+2026-09-03,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,505,Hrs,0.096,48.48,Simulated demo
+2026-09-04,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,388,Hrs,0.096,37.248,Simulated demo
+2026-09-05,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,272,Hrs,0.096,26.112,Simulated demo
+2026-09-06,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,272,Hrs,0.096,26.112,Simulated demo
+2026-09-07,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,504,Hrs,0.096,48.384,Simulated demo
+2026-09-08,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,389,Hrs,0.096,37.344,Simulated demo
+2026-09-09,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,427,Hrs,0.096,40.992,Simulated demo
+2026-09-10,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,466,Hrs,0.096,44.736,Simulated demo
+2026-09-11,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,505,Hrs,0.096,48.48,Simulated demo
+2026-09-12,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,272,Hrs,0.096,26.112,Simulated demo
+2026-09-13,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,272,Hrs,0.096,26.112,Simulated demo
+2026-09-14,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,466,Hrs,0.096,44.736,Simulated demo
+2026-09-15,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,504,Hrs,0.096,48.384,Simulated demo
+2026-09-16,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,389,Hrs,0.096,37.344,Simulated demo
+2026-09-17,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,427,Hrs,0.096,40.992,Simulated demo
+2026-09-18,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,466,Hrs,0.096,44.736,Simulated demo
+2026-09-19,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,272,Hrs,0.096,26.112,Simulated demo
+2026-09-20,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,272,Hrs,0.096,26.112,Simulated demo
+2026-09-21,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,427,Hrs,0.096,40.992,Simulated demo
+2026-09-22,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,466,Hrs,0.096,44.736,Simulated demo
+2026-09-23,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,505,Hrs,0.096,48.48,Simulated demo
+2026-09-24,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,388,Hrs,0.096,37.248,Simulated demo
+2026-09-25,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,427,Hrs,0.096,40.992,Simulated demo
+2026-09-26,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,272,Hrs,0.096,26.112,Simulated demo
+2026-09-27,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,272,Hrs,0.096,26.112,Simulated demo
+2026-09-28,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,388,Hrs,0.096,37.248,Simulated demo
+2026-09-29,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,427,Hrs,0.096,40.992,Simulated demo
+2026-09-30,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,467,Hrs,0.096,44.832,Simulated demo
+2026-09-01,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-02,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-03,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-04,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-05,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-06,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-07,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-08,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-09,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-10,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-11,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-12,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-13,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-14,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-15,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-16,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-17,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-18,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-19,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-20,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-21,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-22,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-23,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-24,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-25,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-26,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-27,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-28,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-29,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-30,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,800,GB-Mo,0.023,18.4,Simulated demo
+2026-09-01,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,533,GB-Mo,0.023,12.259,Simulated demo
+2026-09-02,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,533,GB-Mo,0.023,12.259,Simulated demo
+2026-09-03,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,534,GB-Mo,0.023,12.282,Simulated demo
+2026-09-04,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,533,GB-Mo,0.023,12.259,Simulated demo
+2026-09-05,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,533,GB-Mo,0.023,12.259,Simulated demo
+2026-09-06,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,534,GB-Mo,0.023,12.282,Simulated demo
+2026-09-07,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,533,GB-Mo,0.023,12.259,Simulated demo
+2026-09-08,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,533,GB-Mo,0.023,12.259,Simulated demo
+2026-09-09,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,534,GB-Mo,0.023,12.282,Simulated demo
+2026-09-10,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,533,GB-Mo,0.023,12.259,Simulated demo
+2026-09-11,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,533,GB-Mo,0.023,12.259,Simulated demo
+2026-09-12,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,534,GB-Mo,0.023,12.282,Simulated demo
+2026-09-13,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,533,GB-Mo,0.023,12.259,Simulated demo
+2026-09-14,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,533,GB-Mo,0.023,12.259,Simulated demo
+2026-09-15,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,534,GB-Mo,0.023,12.282,Simulated demo
+2026-09-16,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,533,GB-Mo,0.023,12.259,Simulated demo
+2026-09-17,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,533,GB-Mo,0.023,12.259,Simulated demo
+2026-09-18,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,534,GB-Mo,0.023,12.282,Simulated demo
+2026-09-19,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,533,GB-Mo,0.023,12.259,Simulated demo
+2026-09-20,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,533,GB-Mo,0.023,12.259,Simulated demo
+2026-09-21,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,534,GB-Mo,0.023,12.282,Simulated demo
+2026-09-22,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,533,GB-Mo,0.023,12.259,Simulated demo
+2026-09-23,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,533,GB-Mo,0.023,12.259,Simulated demo
+2026-09-24,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,534,GB-Mo,0.023,12.282,Simulated demo
+2026-09-25,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,533,GB-Mo,0.023,12.259,Simulated demo
+2026-09-26,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,533,GB-Mo,0.023,12.259,Simulated demo
+2026-09-27,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,534,GB-Mo,0.023,12.282,Simulated demo
+2026-09-28,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,533,GB-Mo,0.023,12.259,Simulated demo
+2026-09-29,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,533,GB-Mo,0.023,12.259,Simulated demo
+2026-09-30,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,534,GB-Mo,0.023,12.282,Simulated demo
+2026-09-01,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,21359223,Requests,2e-07,4.2718446,Simulated demo
+2026-09-02,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,23300971,Requests,2e-07,4.6601942,Simulated demo
+2026-09-03,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,25242718,Requests,2e-07,5.0485436,Simulated demo
+2026-09-04,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,19417476,Requests,2e-07,3.8834952,Simulated demo
+2026-09-05,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,13592233,Requests,2e-07,2.7184466,Simulated demo
+2026-09-06,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,13592233,Requests,2e-07,2.7184466,Simulated demo
+2026-09-07,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,25242718,Requests,2e-07,5.0485436,Simulated demo
+2026-09-08,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,19417476,Requests,2e-07,3.8834952,Simulated demo
+2026-09-09,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,21359223,Requests,2e-07,4.2718446,Simulated demo
+2026-09-10,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,23300971,Requests,2e-07,4.6601942,Simulated demo
+2026-09-11,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,25242719,Requests,2e-07,5.0485438,Simulated demo
+2026-09-12,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,13592233,Requests,2e-07,2.7184466,Simulated demo
+2026-09-13,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,13592233,Requests,2e-07,2.7184466,Simulated demo
+2026-09-14,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,23300971,Requests,2e-07,4.6601942,Simulated demo
+2026-09-15,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,25242718,Requests,2e-07,5.0485436,Simulated demo
+2026-09-16,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,19417476,Requests,2e-07,3.8834952,Simulated demo
+2026-09-17,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,21359223,Requests,2e-07,4.2718446,Simulated demo
+2026-09-18,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,23300971,Requests,2e-07,4.6601942,Simulated demo
+2026-09-19,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,13592233,Requests,2e-07,2.7184466,Simulated demo
+2026-09-20,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,13592233,Requests,2e-07,2.7184466,Simulated demo
+2026-09-21,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,21359223,Requests,2e-07,4.2718446,Simulated demo
+2026-09-22,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,23300971,Requests,2e-07,4.6601942,Simulated demo
+2026-09-23,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,25242719,Requests,2e-07,5.0485438,Simulated demo
+2026-09-24,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,19417475,Requests,2e-07,3.883495,Simulated demo
+2026-09-25,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,21359224,Requests,2e-07,4.2718448,Simulated demo
+2026-09-26,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,13592233,Requests,2e-07,2.7184466,Simulated demo
+2026-09-27,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,13592233,Requests,2e-07,2.7184466,Simulated demo
+2026-09-28,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,19417475,Requests,2e-07,3.883495,Simulated demo
+2026-09-29,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,21359224,Requests,2e-07,4.2718448,Simulated demo
+2026-09-30,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,23300971,Requests,2e-07,4.6601942,Simulated demo
+2026-09-01,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,14239482,Requests,2e-07,2.8478964,Simulated demo
+2026-09-02,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,15533980,Requests,2e-07,3.106796,Simulated demo
+2026-09-03,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,16828479,Requests,2e-07,3.3656958,Simulated demo
+2026-09-04,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,12944984,Requests,2e-07,2.5889968,Simulated demo
+2026-09-05,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,9061489,Requests,2e-07,1.8122978,Simulated demo
+2026-09-06,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,9061488,Requests,2e-07,1.8122976,Simulated demo
+2026-09-07,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,16828479,Requests,2e-07,3.3656958,Simulated demo
+2026-09-08,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,12944984,Requests,2e-07,2.5889968,Simulated demo
+2026-09-09,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,14239482,Requests,2e-07,2.8478964,Simulated demo
+2026-09-10,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,15533981,Requests,2e-07,3.1067962,Simulated demo
+2026-09-11,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,16828479,Requests,2e-07,3.3656958,Simulated demo
+2026-09-12,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,9061489,Requests,2e-07,1.8122978,Simulated demo
+2026-09-13,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,9061488,Requests,2e-07,1.8122976,Simulated demo
+2026-09-14,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,15533981,Requests,2e-07,3.1067962,Simulated demo
+2026-09-15,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,16828479,Requests,2e-07,3.3656958,Simulated demo
+2026-09-16,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,12944984,Requests,2e-07,2.5889968,Simulated demo
+2026-09-17,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,14239482,Requests,2e-07,2.8478964,Simulated demo
+2026-09-18,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,15533980,Requests,2e-07,3.106796,Simulated demo
+2026-09-19,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,9061489,Requests,2e-07,1.8122978,Simulated demo
+2026-09-20,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,9061489,Requests,2e-07,1.8122978,Simulated demo
+2026-09-21,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,14239482,Requests,2e-07,2.8478964,Simulated demo
+2026-09-22,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,15533981,Requests,2e-07,3.1067962,Simulated demo
+2026-09-23,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,16828479,Requests,2e-07,3.3656958,Simulated demo
+2026-09-24,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,12944983,Requests,2e-07,2.5889966,Simulated demo
+2026-09-25,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,14239483,Requests,2e-07,2.8478966,Simulated demo
+2026-09-26,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,9061488,Requests,2e-07,1.8122976,Simulated demo
+2026-09-27,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,9061489,Requests,2e-07,1.8122978,Simulated demo
+2026-09-28,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,12944984,Requests,2e-07,2.5889968,Simulated demo
+2026-09-29,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,14239482,Requests,2e-07,2.8478964,Simulated demo
+2026-09-30,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,15533981,Requests,2e-07,3.1067962,Simulated demo
+2026-10-01,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,710,Hrs,0.096,68.16,Simulated demo
+2026-10-02,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,774,Hrs,0.096,74.304,Simulated demo
+2026-10-03,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,452,Hrs,0.096,43.392,Simulated demo
+2026-10-04,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,452,Hrs,0.096,43.392,Simulated demo
+2026-10-05,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,710,Hrs,0.096,68.16,Simulated demo
+2026-10-06,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,775,Hrs,0.096,74.4,Simulated demo
+2026-10-07,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,839,Hrs,0.096,80.544,Simulated demo
+2026-10-08,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,646,Hrs,0.096,62.016,Simulated demo
+2026-10-09,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,710,Hrs,0.096,68.16,Simulated demo
+2026-10-10,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,452,Hrs,0.096,43.392,Simulated demo
+2026-10-11,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,452,Hrs,0.096,43.392,Simulated demo
+2026-10-12,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,645,Hrs,0.096,61.92,Simulated demo
+2026-10-13,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,710,Hrs,0.096,68.16,Simulated demo
+2026-10-14,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,775,Hrs,0.096,74.4,Simulated demo
+2026-10-15,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,839,Hrs,0.096,80.544,Simulated demo
+2026-10-16,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,646,Hrs,0.096,62.016,Simulated demo
+2026-10-17,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,452,Hrs,0.096,43.392,Simulated demo
+2026-10-18,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,452,Hrs,0.096,43.392,Simulated demo
+2026-10-19,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,839,Hrs,0.096,80.544,Simulated demo
+2026-10-20,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,645,Hrs,0.096,61.92,Simulated demo
+2026-10-21,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,711,Hrs,0.096,68.256,Simulated demo
+2026-10-22,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,774,Hrs,0.096,74.304,Simulated demo
+2026-10-23,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,840,Hrs,0.096,80.64,Simulated demo
+2026-10-24,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,451,Hrs,0.096,43.296,Simulated demo
+2026-10-25,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,452,Hrs,0.096,43.392,Simulated demo
+2026-10-26,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,775,Hrs,0.096,74.4,Simulated demo
+2026-10-27,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,839,Hrs,0.096,80.544,Simulated demo
+2026-10-28,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,646,Hrs,0.096,62.016,Simulated demo
+2026-10-29,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,710,Hrs,0.096,68.16,Simulated demo
+2026-10-30,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,775,Hrs,0.096,74.4,Simulated demo
+2026-10-31,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,452,Hrs,0.096,43.392,Simulated demo
+2026-10-01,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,473,Hrs,0.096,45.408,Simulated demo
+2026-10-02,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,516,Hrs,0.096,49.536,Simulated demo
+2026-10-03,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,302,Hrs,0.096,28.992,Simulated demo
+2026-10-04,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,301,Hrs,0.096,28.896,Simulated demo
+2026-10-05,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,473,Hrs,0.096,45.408,Simulated demo
+2026-10-06,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,517,Hrs,0.096,49.632,Simulated demo
+2026-10-07,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,559,Hrs,0.096,53.664,Simulated demo
+2026-10-08,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,431,Hrs,0.096,41.376,Simulated demo
+2026-10-09,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,473,Hrs,0.096,45.408,Simulated demo
+2026-10-10,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,301,Hrs,0.096,28.896,Simulated demo
+2026-10-11,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,302,Hrs,0.096,28.992,Simulated demo
+2026-10-12,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,430,Hrs,0.096,41.28,Simulated demo
+2026-10-13,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,473,Hrs,0.096,45.408,Simulated demo
+2026-10-14,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,517,Hrs,0.096,49.632,Simulated demo
+2026-10-15,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,559,Hrs,0.096,53.664,Simulated demo
+2026-10-16,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,431,Hrs,0.096,41.376,Simulated demo
+2026-10-17,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,301,Hrs,0.096,28.896,Simulated demo
+2026-10-18,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,301,Hrs,0.096,28.896,Simulated demo
+2026-10-19,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,560,Hrs,0.096,53.76,Simulated demo
+2026-10-20,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,430,Hrs,0.096,41.28,Simulated demo
+2026-10-21,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,474,Hrs,0.096,45.504,Simulated demo
+2026-10-22,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,516,Hrs,0.096,49.536,Simulated demo
+2026-10-23,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,560,Hrs,0.096,53.76,Simulated demo
+2026-10-24,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,301,Hrs,0.096,28.896,Simulated demo
+2026-10-25,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,301,Hrs,0.096,28.896,Simulated demo
+2026-10-26,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,516,Hrs,0.096,49.536,Simulated demo
+2026-10-27,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,560,Hrs,0.096,53.76,Simulated demo
+2026-10-28,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,430,Hrs,0.096,41.28,Simulated demo
+2026-10-29,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,474,Hrs,0.096,45.504,Simulated demo
+2026-10-30,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,516,Hrs,0.096,49.536,Simulated demo
+2026-10-31,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,302,Hrs,0.096,28.992,Simulated demo
+2026-10-01,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,851,GB-Mo,0.023,19.573,Simulated demo
+2026-10-02,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,852,GB-Mo,0.023,19.596,Simulated demo
+2026-10-03,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,851,GB-Mo,0.023,19.573,Simulated demo
+2026-10-04,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,852,GB-Mo,0.023,19.596,Simulated demo
+2026-10-05,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,852,GB-Mo,0.023,19.596,Simulated demo
+2026-10-06,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,851,GB-Mo,0.023,19.573,Simulated demo
+2026-10-07,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,852,GB-Mo,0.023,19.596,Simulated demo
+2026-10-08,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,851,GB-Mo,0.023,19.573,Simulated demo
+2026-10-09,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,852,GB-Mo,0.023,19.596,Simulated demo
+2026-10-10,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,852,GB-Mo,0.023,19.596,Simulated demo
+2026-10-11,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,851,GB-Mo,0.023,19.573,Simulated demo
+2026-10-12,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,852,GB-Mo,0.023,19.596,Simulated demo
+2026-10-13,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,851,GB-Mo,0.023,19.573,Simulated demo
+2026-10-14,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,852,GB-Mo,0.023,19.596,Simulated demo
+2026-10-15,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,852,GB-Mo,0.023,19.596,Simulated demo
+2026-10-16,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,851,GB-Mo,0.023,19.573,Simulated demo
+2026-10-17,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,852,GB-Mo,0.023,19.596,Simulated demo
+2026-10-18,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,852,GB-Mo,0.023,19.596,Simulated demo
+2026-10-19,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,851,GB-Mo,0.023,19.573,Simulated demo
+2026-10-20,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,852,GB-Mo,0.023,19.596,Simulated demo
+2026-10-21,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,851,GB-Mo,0.023,19.573,Simulated demo
+2026-10-22,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,852,GB-Mo,0.023,19.596,Simulated demo
+2026-10-23,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,852,GB-Mo,0.023,19.596,Simulated demo
+2026-10-24,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,851,GB-Mo,0.023,19.573,Simulated demo
+2026-10-25,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,852,GB-Mo,0.023,19.596,Simulated demo
+2026-10-26,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,851,GB-Mo,0.023,19.573,Simulated demo
+2026-10-27,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,852,GB-Mo,0.023,19.596,Simulated demo
+2026-10-28,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,852,GB-Mo,0.023,19.596,Simulated demo
+2026-10-29,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,851,GB-Mo,0.023,19.573,Simulated demo
+2026-10-30,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,852,GB-Mo,0.023,19.596,Simulated demo
+2026-10-31,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,852,GB-Mo,0.023,19.596,Simulated demo
+2026-10-01,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,567,GB-Mo,0.023,13.041,Simulated demo
+2026-10-02,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-03,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-04,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,567,GB-Mo,0.023,13.041,Simulated demo
+2026-10-05,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-06,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-07,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-08,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,567,GB-Mo,0.023,13.041,Simulated demo
+2026-10-09,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-10,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-11,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-12,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,567,GB-Mo,0.023,13.041,Simulated demo
+2026-10-13,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-14,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-15,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-16,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,567,GB-Mo,0.023,13.041,Simulated demo
+2026-10-17,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-18,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-19,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-20,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,567,GB-Mo,0.023,13.041,Simulated demo
+2026-10-21,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-22,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-23,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-24,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,567,GB-Mo,0.023,13.041,Simulated demo
+2026-10-25,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-26,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-27,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-28,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,567,GB-Mo,0.023,13.041,Simulated demo
+2026-10-29,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-30,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-31,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,568,GB-Mo,0.023,13.064,Simulated demo
+2026-10-01,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,23392405,Requests,2e-07,4.678481,Simulated demo
+2026-10-02,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,25518987,Requests,2e-07,5.1037974,Simulated demo
+2026-10-03,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,14886076,Requests,2e-07,2.9772152,Simulated demo
+2026-10-04,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,14886076,Requests,2e-07,2.9772152,Simulated demo
+2026-10-05,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,23392405,Requests,2e-07,4.678481,Simulated demo
+2026-10-06,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,25518987,Requests,2e-07,5.1037974,Simulated demo
+2026-10-07,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,27645570,Requests,2e-07,5.529114,Simulated demo
+2026-10-08,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,21265823,Requests,2e-07,4.2531646,Simulated demo
+2026-10-09,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,23392405,Requests,2e-07,4.678481,Simulated demo
+2026-10-10,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,14886076,Requests,2e-07,2.9772152,Simulated demo
+2026-10-11,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,14886076,Requests,2e-07,2.9772152,Simulated demo
+2026-10-12,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,21265822,Requests,2e-07,4.2531644,Simulated demo
+2026-10-13,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,23392405,Requests,2e-07,4.678481,Simulated demo
+2026-10-14,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,25518988,Requests,2e-07,5.1037976,Simulated demo
+2026-10-15,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,27645569,Requests,2e-07,5.5291138,Simulated demo
+2026-10-16,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,21265823,Requests,2e-07,4.2531646,Simulated demo
+2026-10-17,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,14886076,Requests,2e-07,2.9772152,Simulated demo
+2026-10-18,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,14886076,Requests,2e-07,2.9772152,Simulated demo
+2026-10-19,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,27645570,Requests,2e-07,5.529114,Simulated demo
+2026-10-20,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,21265822,Requests,2e-07,4.2531644,Simulated demo
+2026-10-21,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,23392406,Requests,2e-07,4.6784812,Simulated demo
+2026-10-22,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,25518987,Requests,2e-07,5.1037974,Simulated demo
+2026-10-23,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,27645570,Requests,2e-07,5.529114,Simulated demo
+2026-10-24,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,14886075,Requests,2e-07,2.977215,Simulated demo
+2026-10-25,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,14886076,Requests,2e-07,2.9772152,Simulated demo
+2026-10-26,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,25518988,Requests,2e-07,5.1037976,Simulated demo
+2026-10-27,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,27645569,Requests,2e-07,5.5291138,Simulated demo
+2026-10-28,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,21265823,Requests,2e-07,4.2531646,Simulated demo
+2026-10-29,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,23392405,Requests,2e-07,4.678481,Simulated demo
+2026-10-30,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,25518988,Requests,2e-07,5.1037976,Simulated demo
+2026-10-31,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,14886076,Requests,2e-07,2.9772152,Simulated demo
+2026-10-01,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,15594936,Requests,2e-07,3.1189872,Simulated demo
+2026-10-02,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,17012658,Requests,2e-07,3.4025316,Simulated demo
+2026-10-03,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,9924051,Requests,2e-07,1.9848102,Simulated demo
+2026-10-04,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,9924051,Requests,2e-07,1.9848102,Simulated demo
+2026-10-05,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,15594936,Requests,2e-07,3.1189872,Simulated demo
+2026-10-06,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,17012659,Requests,2e-07,3.4025318,Simulated demo
+2026-10-07,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,18430379,Requests,2e-07,3.6860758,Simulated demo
+2026-10-08,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,14177216,Requests,2e-07,2.8354432,Simulated demo
+2026-10-09,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,15594936,Requests,2e-07,3.1189872,Simulated demo
+2026-10-10,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,9924051,Requests,2e-07,1.9848102,Simulated demo
+2026-10-11,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,9924051,Requests,2e-07,1.9848102,Simulated demo
+2026-10-12,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,14177215,Requests,2e-07,2.835443,Simulated demo
+2026-10-13,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,15594936,Requests,2e-07,3.1189872,Simulated demo
+2026-10-14,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,17012659,Requests,2e-07,3.4025318,Simulated demo
+2026-10-15,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,18430379,Requests,2e-07,3.6860758,Simulated demo
+2026-10-16,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,14177216,Requests,2e-07,2.8354432,Simulated demo
+2026-10-17,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,9924050,Requests,2e-07,1.98481,Simulated demo
+2026-10-18,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,9924051,Requests,2e-07,1.9848102,Simulated demo
+2026-10-19,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,18430380,Requests,2e-07,3.686076,Simulated demo
+2026-10-20,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,14177215,Requests,2e-07,2.835443,Simulated demo
+2026-10-21,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,15594937,Requests,2e-07,3.1189874,Simulated demo
+2026-10-22,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,17012658,Requests,2e-07,3.4025316,Simulated demo
+2026-10-23,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,18430380,Requests,2e-07,3.686076,Simulated demo
+2026-10-24,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,9924050,Requests,2e-07,1.98481,Simulated demo
+2026-10-25,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,9924051,Requests,2e-07,1.9848102,Simulated demo
+2026-10-26,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,17012658,Requests,2e-07,3.4025316,Simulated demo
+2026-10-27,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,18430380,Requests,2e-07,3.686076,Simulated demo
+2026-10-28,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,14177215,Requests,2e-07,2.835443,Simulated demo
+2026-10-29,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,15594937,Requests,2e-07,3.1189874,Simulated demo
+2026-10-30,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,17012658,Requests,2e-07,3.4025316,Simulated demo
+2026-10-31,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,9924051,Requests,2e-07,1.9848102,Simulated demo
+2026-11-01,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,550,Hrs,0.096,52.8,Simulated demo
+2026-11-02,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,945,Hrs,0.096,90.72,Simulated demo
+2026-11-03,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,1023,Hrs,0.096,98.208,Simulated demo
+2026-11-04,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,786,Hrs,0.096,75.456,Simulated demo
+2026-11-05,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,866,Hrs,0.096,83.136,Simulated demo
+2026-11-06,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,944,Hrs,0.096,90.624,Simulated demo
+2026-11-07,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,551,Hrs,0.096,52.896,Simulated demo
+2026-11-08,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,551,Hrs,0.096,52.896,Simulated demo
+2026-11-09,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,865,Hrs,0.096,83.04,Simulated demo
+2026-11-10,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,945,Hrs,0.096,90.72,Simulated demo
+2026-11-11,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,1023,Hrs,0.096,98.208,Simulated demo
+2026-11-12,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,787,Hrs,0.096,75.552,Simulated demo
+2026-11-13,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,865,Hrs,0.096,83.04,Simulated demo
+2026-11-14,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,551,Hrs,0.096,52.896,Simulated demo
+2026-11-15,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,551,Hrs,0.096,52.896,Simulated demo
+2026-11-16,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,787,Hrs,0.096,75.552,Simulated demo
+2026-11-17,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,865,Hrs,0.096,83.04,Simulated demo
+2026-11-18,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,945,Hrs,0.096,90.72,Simulated demo
+2026-11-19,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,1022,Hrs,0.096,98.112,Simulated demo
+2026-11-20,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,787,Hrs,0.096,75.552,Simulated demo
+2026-11-21,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,551,Hrs,0.096,52.896,Simulated demo
+2026-11-22,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,551,Hrs,0.096,52.896,Simulated demo
+2026-11-23,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,1023,Hrs,0.096,98.208,Simulated demo
+2026-11-24,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,787,Hrs,0.096,75.552,Simulated demo
+2026-11-25,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,865,Hrs,0.096,83.04,Simulated demo
+2026-11-26,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,945,Hrs,0.096,90.72,Simulated demo
+2026-11-27,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,1023,Hrs,0.096,98.208,Simulated demo
+2026-11-28,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,550,Hrs,0.096,52.8,Simulated demo
+2026-11-29,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,551,Hrs,0.096,52.896,Simulated demo
+2026-11-30,AmazonEC2,us-east-1,E-commerce,us-east-1-AmazonEC2,m5.large,945,Hrs,0.096,90.72,Simulated demo
+2026-11-01,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,367,Hrs,0.096,35.232,Simulated demo
+2026-11-02,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,629,Hrs,0.096,60.384,Simulated demo
+2026-11-03,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,682,Hrs,0.096,65.472,Simulated demo
+2026-11-04,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,525,Hrs,0.096,50.4,Simulated demo
+2026-11-05,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,577,Hrs,0.096,55.392,Simulated demo
+2026-11-06,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,629,Hrs,0.096,60.384,Simulated demo
+2026-11-07,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,368,Hrs,0.096,35.328,Simulated demo
+2026-11-08,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,367,Hrs,0.096,35.232,Simulated demo
+2026-11-09,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,577,Hrs,0.096,55.392,Simulated demo
+2026-11-10,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,629,Hrs,0.096,60.384,Simulated demo
+2026-11-11,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,682,Hrs,0.096,65.472,Simulated demo
+2026-11-12,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,525,Hrs,0.096,50.4,Simulated demo
+2026-11-13,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,577,Hrs,0.096,55.392,Simulated demo
+2026-11-14,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,367,Hrs,0.096,35.232,Simulated demo
+2026-11-15,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,367,Hrs,0.096,35.232,Simulated demo
+2026-11-16,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,525,Hrs,0.096,50.4,Simulated demo
+2026-11-17,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,577,Hrs,0.096,55.392,Simulated demo
+2026-11-18,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,630,Hrs,0.096,60.48,Simulated demo
+2026-11-19,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,681,Hrs,0.096,65.376,Simulated demo
+2026-11-20,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,525,Hrs,0.096,50.4,Simulated demo
+2026-11-21,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,367,Hrs,0.096,35.232,Simulated demo
+2026-11-22,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,367,Hrs,0.096,35.232,Simulated demo
+2026-11-23,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,682,Hrs,0.096,65.472,Simulated demo
+2026-11-24,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,525,Hrs,0.096,50.4,Simulated demo
+2026-11-25,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,577,Hrs,0.096,55.392,Simulated demo
+2026-11-26,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,630,Hrs,0.096,60.48,Simulated demo
+2026-11-27,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,682,Hrs,0.096,65.472,Simulated demo
+2026-11-28,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,367,Hrs,0.096,35.232,Simulated demo
+2026-11-29,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,367,Hrs,0.096,35.232,Simulated demo
+2026-11-30,AmazonEC2,us-west-2,Analytics,us-west-2-AmazonEC2,m5.large,630,Hrs,0.096,60.48,Simulated demo
+2026-11-01,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-02,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-03,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-04,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-05,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-06,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-07,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-08,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-09,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-10,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-11,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-12,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-13,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-14,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-15,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-16,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-17,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-18,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-19,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-20,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-21,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-22,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-23,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-24,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-25,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-26,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-27,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-28,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-29,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-30,AmazonS3,us-east-1,E-commerce,us-east-1-AmazonS3,Standard,960,GB-Mo,0.023,22.08,Simulated demo
+2026-11-01,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-02,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-03,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-04,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-05,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-06,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-07,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-08,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-09,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-10,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-11,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-12,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-13,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-14,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-15,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-16,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-17,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-18,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-19,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-20,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-21,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-22,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-23,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-24,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-25,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-26,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-27,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-28,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-29,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-30,AmazonS3,us-west-2,IT Operations,us-west-2-AmazonS3,Standard,640,GB-Mo,0.023,14.72,Simulated demo
+2026-11-01,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,17626229,Requests,2e-07,3.5252458,Simulated demo
+2026-11-02,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,30216393,Requests,2e-07,6.0432786,Simulated demo
+2026-11-03,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,32734427,Requests,2e-07,6.5468854,Simulated demo
+2026-11-04,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,25180328,Requests,2e-07,5.0360656,Simulated demo
+2026-11-05,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,27698360,Requests,2e-07,5.539672,Simulated demo
+2026-11-06,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,30216394,Requests,2e-07,6.0432788,Simulated demo
+2026-11-07,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,17626229,Requests,2e-07,3.5252458,Simulated demo
+2026-11-08,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,17626230,Requests,2e-07,3.525246,Simulated demo
+2026-11-09,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,27698360,Requests,2e-07,5.539672,Simulated demo
+2026-11-10,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,30216394,Requests,2e-07,6.0432788,Simulated demo
+2026-11-11,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,32734426,Requests,2e-07,6.5468852,Simulated demo
+2026-11-12,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,25180328,Requests,2e-07,5.0360656,Simulated demo
+2026-11-13,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,27698361,Requests,2e-07,5.5396722,Simulated demo
+2026-11-14,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,17626229,Requests,2e-07,3.5252458,Simulated demo
+2026-11-15,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,17626230,Requests,2e-07,3.525246,Simulated demo
+2026-11-16,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,25180327,Requests,2e-07,5.0360654,Simulated demo
+2026-11-17,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,27698361,Requests,2e-07,5.5396722,Simulated demo
+2026-11-18,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,30216394,Requests,2e-07,6.0432788,Simulated demo
+2026-11-19,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,32734426,Requests,2e-07,6.5468852,Simulated demo
+2026-11-20,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,25180328,Requests,2e-07,5.0360656,Simulated demo
+2026-11-21,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,17626229,Requests,2e-07,3.5252458,Simulated demo
+2026-11-22,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,17626230,Requests,2e-07,3.525246,Simulated demo
+2026-11-23,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,32734426,Requests,2e-07,6.5468852,Simulated demo
+2026-11-24,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,25180328,Requests,2e-07,5.0360656,Simulated demo
+2026-11-25,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,27698360,Requests,2e-07,5.539672,Simulated demo
+2026-11-26,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,30216394,Requests,2e-07,6.0432788,Simulated demo
+2026-11-27,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,32734426,Requests,2e-07,6.5468852,Simulated demo
+2026-11-28,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,17626230,Requests,2e-07,3.525246,Simulated demo
+2026-11-29,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,17626229,Requests,2e-07,3.5252458,Simulated demo
+2026-11-30,AWSLambda,us-east-1,E-commerce,us-east-1-AWSLambda,Requests,30216394,Requests,2e-07,6.0432788,Simulated demo
+2026-11-01,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,11750819,Requests,2e-07,2.3501638,Simulated demo
+2026-11-02,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,20144262,Requests,2e-07,4.0288524,Simulated demo
+2026-11-03,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,21822951,Requests,2e-07,4.3645902,Simulated demo
+2026-11-04,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,16786886,Requests,2e-07,3.3573772,Simulated demo
+2026-11-05,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,18465573,Requests,2e-07,3.6931146,Simulated demo
+2026-11-06,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,20144263,Requests,2e-07,4.0288526,Simulated demo
+2026-11-07,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,11750819,Requests,2e-07,2.3501638,Simulated demo
+2026-11-08,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,11750820,Requests,2e-07,2.350164,Simulated demo
+2026-11-09,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,18465574,Requests,2e-07,3.6931148,Simulated demo
+2026-11-10,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,20144262,Requests,2e-07,4.0288524,Simulated demo
+2026-11-11,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,21822951,Requests,2e-07,4.3645902,Simulated demo
+2026-11-12,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,16786885,Requests,2e-07,3.357377,Simulated demo
+2026-11-13,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,18465574,Requests,2e-07,3.6931148,Simulated demo
+2026-11-14,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,11750820,Requests,2e-07,2.350164,Simulated demo
+2026-11-15,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,11750819,Requests,2e-07,2.3501638,Simulated demo
+2026-11-16,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,16786885,Requests,2e-07,3.357377,Simulated demo
+2026-11-17,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,18465574,Requests,2e-07,3.6931148,Simulated demo
+2026-11-18,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,20144263,Requests,2e-07,4.0288526,Simulated demo
+2026-11-19,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,21822950,Requests,2e-07,4.36459,Simulated demo
+2026-11-20,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,16786886,Requests,2e-07,3.3573772,Simulated demo
+2026-11-21,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,11750819,Requests,2e-07,2.3501638,Simulated demo
+2026-11-22,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,11750820,Requests,2e-07,2.350164,Simulated demo
+2026-11-23,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,21822951,Requests,2e-07,4.3645902,Simulated demo
+2026-11-24,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,16786885,Requests,2e-07,3.357377,Simulated demo
+2026-11-25,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,18465574,Requests,2e-07,3.6931148,Simulated demo
+2026-11-26,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,20144262,Requests,2e-07,4.0288524,Simulated demo
+2026-11-27,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,21822951,Requests,2e-07,4.3645902,Simulated demo
+2026-11-28,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,11750820,Requests,2e-07,2.350164,Simulated demo
+2026-11-29,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,11750819,Requests,2e-07,2.3501638,Simulated demo
+2026-11-30,AWSLambda,us-west-2,Analytics,us-west-2-AWSLambda,Requests,20144263,Requests,2e-07,4.0288526,Simulated demo

@@ -1,0 +1,25 @@
+Month,Section,Item,Value,Unit,Source
+2026-11,Summary,Monthly spending,5200.0,USD,Simulated billing and utilization
+2026-11,Summary,Annual estimate,62400.0,USD,Simulated billing and utilization
+2026-11,Summary,Monthly budget,5000,USD,Simulated billing and utilization
+2026-11,Summary,Budget utilization,104.0,%,Simulated billing and utilization
+2026-11,Summary,Monthly savings,910.0,USD,Simulated billing and utilization
+2026-11,Summary,Projected spending,4290.0,USD,Simulated billing and utilization
+2026-11,Summary,Savings rate,17.5,%,Simulated billing and utilization
+2026-11,Summary,15% target,Met,,Simulated billing and utilization
+2026-09,Monthly spending,2026-09,4000.0,USD,Simulated billing and utilization
+2026-10,Monthly spending,2026-10,4500.0,USD,Simulated billing and utilization
+2026-11,Monthly spending,2026-11,5200.0,USD,Simulated billing and utilization
+2026-11,Service,AmazonEC2,3840.0,USD,Simulated billing and utilization
+2026-11,Service,AmazonS3,1104.0,USD,Simulated billing and utilization
+2026-11,Service,AWSLambda,256.0,USD,Simulated billing and utilization
+2026-11,Region,us-east-1,3120.0,USD,Simulated billing and utilization
+2026-11,Region,us-west-2,2080.0,USD,Simulated billing and utilization
+2026-11,Department,E-commerce,3120.0,USD,Simulated billing and utilization
+2026-11,Department,Analytics,1638.4,USD,Simulated billing and utilization
+2026-11,Department,IT Operations,441.6,USD,Simulated billing and utilization
+2026-11,Selected savings,Pause idle EC2 workers,384.0,USD,Simulated billing and utilization
+2026-11,Selected savings,Right-size the EC2 fleet,345.6,USD,Simulated billing and utilization
+2026-11,Selected savings,Remove duplicate S3 files,82.8,USD,Simulated billing and utilization
+2026-11,Selected savings,Expire old S3 backups,73.6,USD,Simulated billing and utilization
+2026-11,Selected savings,Prevent duplicate Lambda requests,24.0,USD,Simulated billing and utilization

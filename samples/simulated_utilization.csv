@@ -1,0 +1,6 @@
+resource_id,instances,peak_cpu,peak_memory,idle_hours_each,duplicate_gb_months,expired_backup_gb_months,duplicate_requests,month,source
+us-east-1-AmazonEC2,60,59,52,,,,,2026-11,Simulated
+us-west-2-AmazonEC2,40,,,100,,,,2026-11,Simulated
+us-east-1-AmazonS3,,,,,3600,,,2026-11,Simulated
+us-west-2-AmazonS3,,,,,,3200,,2026-11,Simulated
+us-east-1-AWSLambda,,,,,,,120000000,2026-11,Simulated

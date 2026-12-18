@@ -1,0 +1,10 @@
+{
+  "Right-sized": {
+    "description": "Reduce compute hours and storage footprint",
+    "quantity_factor": 0.75
+  },
+  "Growth": {
+    "description": "Increase usage by 30%",
+    "quantity_factor": 1.3
+  }
+}

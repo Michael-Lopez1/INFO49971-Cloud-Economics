@@ -1,0 +1,11 @@
+date,resource_id,service,description,region,usage_type,unit,quantity,unit_price,scenario,team,project,environment,owner,tags
+2026-10-01,web-ec2-01,AmazonEC2,t3.micro Linux instance,us-east-1,Instance hours,Hrs,24,0.0116,Baseline,Platform,StudentPortal,dev,team-platform,team=Platform;project=StudentPortal
+2026-10-01,assets-s3-01,AmazonS3,S3 Standard storage,us-east-1,Storage,GB-Mo,100,0.023,Baseline,Web,StudentPortal,dev,team-web,team=Web;project=StudentPortal
+2026-10-01,api-lambda-01,AWSLambda,Lambda requests,us-east-1,Requests,Requests,1000000,2e-07,Baseline,API,StudentPortal,prod,team-api,team=API;project=StudentPortal
+2026-10-02,web-ec2-01,AmazonEC2,t3.micro Linux instance,us-east-1,Instance hours,Hrs,24,0.0116,Baseline,Platform,StudentPortal,dev,team-platform,team=Platform;project=StudentPortal
+2026-10-02,assets-s3-01,AmazonS3,S3 Standard storage,us-east-1,Storage,GB-Mo,102,0.023,Baseline,Web,StudentPortal,dev,team-web,team=Web;project=StudentPortal
+2026-10-03,web-ec2-01,AmazonEC2,t3.micro Linux instance,us-east-1,Instance hours,Hrs,24,0.0116,Baseline,Platform,StudentPortal,dev,team-platform,team=Platform;project=StudentPortal
+2026-10-03,api-lambda-01,AWSLambda,Lambda requests,us-east-1,Requests,Requests,1200000,2e-07,Baseline,API,StudentPortal,prod,team-api,team=API;project=StudentPortal
+2026-10-04,web-ec2-01,AmazonEC2,t3.micro Linux instance,us-east-1,Instance hours,Hrs,24,0.0116,Baseline,Platform,StudentPortal,dev,team-platform,team=Platform;project=StudentPortal
+2026-10-05,web-ec2-01,AmazonEC2,t3.micro Linux instance,us-east-1,Instance hours,Hrs,24,0.0116,Baseline,Platform,StudentPortal,dev,team-platform,team=Platform;project=StudentPortal
+2026-10-06,web-ec2-01,AmazonEC2,t3.micro Linux instance,us-east-1,Instance hours,Hrs,48,0.0116,Baseline,Platform,StudentPortal,dev,team-platform,team=Platform;project=StudentPortal
